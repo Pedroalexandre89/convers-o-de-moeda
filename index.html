@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,400,700;1,75..100,400,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Projeto-Converter-moeda</title>
+</head>
+
+<body>
+
+<main>
+    <label>Converter <b>de</b></label>
+    <select class="select-from">
+        <option value="brl">R$ Real Brasileiro</option>
+        <option value="dolar">US$ Dólar Americano</option>
+        <option value="euro">€ Euro</option>
+        <option value="libra">£ Libra Esterlina</option>
+        <option value="bitcoin">BTC Bitcoin</option>
+    </select>
+
+    <label>Converter <b>para</b></label>
+    <select class="select-to">
+        <option value="dolar">US$ Dólar Americano</option>
+        <option value="euro">€ Euro</option>
+        <option value="brl">R$ Real Brasileiro</option>
+        <option value="libra">£ Libra Esterlina</option>
+        <option value="bitcoin">BTC Bitcoin</option>
+    </select>
+
+    <input class="input-currency" type="number" placeholder="10.00">
+    <button class="convert-button">Converter</button>
+
+    <section>
+        <div class="currency-box">
+            <img class="img-from" src="./assets/real.png" alt="bandeira-origem">
+            <p class="name-from">Real</p>
+            <p class="currency-value-to-convert">R$ 0,00</p>
+        </div>
+
+        <img class="arrow" src="./assets/arrow.png" alt="seta">
+
+        <div class="currency-box">
+            <img class="img-to" src="./assets/usa.png" alt="bandeira-destino">
+            <p class="name-to">Dólar Americano</p>
+            <p class="currency-value">US$ 0,00</p>
+        </div>
+    </section>
+</main>
+
+<script src="./script.js"></script>
+
+</body>
